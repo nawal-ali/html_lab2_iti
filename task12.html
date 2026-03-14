@@ -1,0 +1,122 @@
+<html>
+	<head>
+		<title> Task 12 (Forms) </title>
+	</head>
+
+	<body>
+		<form>
+			<table border="1" width="50%" align="center" cellspacing="4" cellpadding="10">
+				<tr>
+					<th colspan="2"> Registeration Form</th>
+				</tr>
+				<tr>
+					<td>UserName</td>
+					<td>
+						<input type="text" name="username">
+					</td>
+				</tr>
+				<tr>
+					<td>UserPass</td>
+					<td>
+						<input type="text" name="userpassword">
+					</td>
+				</tr>
+				<tr>
+					<td rowspan="2">Gender</td>
+					<td><input type="radio" name="gender" value="Male"> Male</td>
+				</tr>
+				<tr>
+					<td><input type="radio" name="gender" value="Female"> Female</td>
+				</tr>
+				<tr>
+					<td>University</td>
+					<td>
+						<select name="univeristy">
+							<option value="TA">Tanta</option>
+		 					<option value="CAI">Cairo</option>
+		 					<option value="ALEX">Alex</option>
+							<option value="MANS" selected>Mansoura</option>
+							<option value="FAY">Fayoum</option>
+						</select>
+					</td>
+				</tr>
+				<tr>
+					<td> Courses </td>
+					<td>
+						<select name="Courses" multiple size="4">
+							<option value="html">Hyper Text Markup Language</option>
+		 					<option selected value="xml">Extensible MarKup Language</option>
+		 					<option selected value="csharp">Visual C#</option>
+							<option value="SQL">Structurd Query Language</option>
+							<option value="py">Python</option>
+							<option value="css">Cascading Style Sheet</option>
+							<option value="XML">Extensible Style Sheet</option>
+						</select>
+					</td>
+				</tr>
+				<tr>
+					<td>CV</td>
+					<td>
+						<input type="file">
+					</td>
+				</tr>
+				<tr>
+					<td>Class</td>
+					<td>
+						<input type="radio" name="class" value="a"> Class A
+						<br>
+						<input type="radio" name="class" value="b"> Class B
+						<br>
+						<input type="radio" name="class" value="c"> Class C
+					</td>
+				</tr>
+				<tr>
+					<td colspan="2">Interests</td>
+				</tr>
+				<tr>
+					<td colspan="2">		
+						<table  border="1" cellspacing="4" cellpadding="10" width="100%">
+							<tr>
+								<td>
+									<input type="checkbox" value="fb">
+								</td>	
+								<td>Fottball</td>
+								<td>
+									<input type="checkbox" value="sw">
+								</td>	
+								<td>Swimming</td>
+								<td>
+									<input type="checkbox" value="rn">
+								</td>	
+								<td>Running</td>
+							</tr>
+							<tr>
+								<td>
+									<input type="checkbox" value="co">
+								</td>	
+								<td>Coding</td>
+								<td>
+									<input type="checkbox" value="de">
+								</td>	
+								<td>Designing</td>
+								<td>
+									<input type="checkbox" value="wr">
+								</td>	
+								<td>Writing</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<input type="submit" value="Register">
+					</td>
+					<td>
+						<input type="reset" value="Cancel">
+					</td>
+				</tr>
+				<tr></tr>
+			</table>
+		</from>
+	</body>
+</html>
